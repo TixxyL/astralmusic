@@ -6,16 +6,19 @@ No hace falta otro host ni otro Lavalink: **un solo proceso prende todos los bot
 
 ```mermaid
 flowchart LR
+    L["🎛️ Lavalink<br/>(uno para todos)"]
     subgraph P["Un solo programa (npm start)"]
+        direction TB
         B1["AstralMusic"]
         B2["AstralMusic 2"]
         B3["AstralMusic 3"]
         B4["AstralMusic 4"]
     end
-    B1 & B2 & B3 & B4 --> L["Lavalink"]
+    L <--> P
     B1 --> C1["🔊 General"]
     B2 --> C2["🔊 Gaming"]
     B3 --> C3["🔊 Música"]
+    B4 -.-> C4["💤 Libre"]
 ```
 
 ---
