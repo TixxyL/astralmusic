@@ -1,0 +1,17 @@
+# Dependencias
+node_modules/
+
+# Secretos: NUNCA subas tu .env (tiene los tokens de tus bots)
+.env
+
+# Archivos de Lavalink que se generan solos
+logs/
+lavalink/logs/
+lavalink/plugins/
+lavalink/Lavalink.jar
+lavalink/.cache/
+
+# Varios
+npm-debug.log*
+.DS_Store
+Thumbs.db

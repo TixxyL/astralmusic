@@ -1,0 +1,40 @@
+{
+  "name": "astralmusic",
+  "version": "1.0.0",
+  "description": "Bots de música para Discord con Lavalink v4: YouTube, Spotify y SoundCloud, varios bots en un solo proceso (discord.js v14 + lavalink-client)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node scripts/check.js",
+    "probar-lavalink": "node scripts/probar-lavalink.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "music-bot",
+    "lavalink",
+    "discord.js",
+    "spotify",
+    "youtube"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TixxyL/astralmusic.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TixxyL/astralmusic/issues"
+  },
+  "homepage": "https://github.com/TixxyL/astralmusic#readme",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "dotenv": "^17.4.2",
+    "lavalink-client": "^2.11.2",
+    "spotify-uri": "~4.1.0",
+    "spotify-url-info": "^3.3.3"
+  }
+}
